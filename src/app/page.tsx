@@ -113,10 +113,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
           <span>&copy; 2026 ToolboxLite</span>
           <div className="flex gap-4">
-            <a href="/privacy" className="hover:text-foreground transition-colors">
+            <a href="/privacy" className="hover:text-foreground transition-colors py-3 min-h-[44px] inline-flex items-center">
               隐私政策
             </a>
-            <a href="/terms" className="hover:text-foreground transition-colors">
+            <a href="/terms" className="hover:text-foreground transition-colors py-3 min-h-[44px] inline-flex items-center">
               服务条款
             </a>
           </div>
